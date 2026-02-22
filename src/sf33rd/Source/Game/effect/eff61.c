@@ -17,10 +17,10 @@ void EFF61_SLIDE_IN(WORK_Other_CONN* ewk);
 void EFF61_SLIDE_OUT(WORK_Other_CONN* /* unused */);
 void EFF61_SUDDENLY(WORK_Other_CONN* ewk);
 
-const s8* Menu_Letter_Data[66] = { "ARCADE",
-                                   "VERSUS",
-                                   "TRAINING",
-                                   "SYSTEM DIRECTION",
+const s8* Menu_Letter_Data[66] = { "NICOLAAAS",
+                                   "MODO CARNI",
+                                   "DANGER ROOM",
+                                   "CHUPALO FC2",
 #if defined(NETPLAY_ENABLED)
                                    "NETWORK",
 #else

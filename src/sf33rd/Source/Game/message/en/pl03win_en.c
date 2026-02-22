@@ -27,33 +27,33 @@ static s8* msgWinPL03_17P[1] = { "" };
 static s8* msgWinPL03_18P[1] = { "" };
 static s8* msgWinPL03_19P[1] = { "" };
 static s8* msgWinPL03_20P[2] = {
-    "   I see why you lost... You weren't            ",
-    "   having any fun during the fight!             ",
+    "   Yo. Soy. El hueon. Mas perro que hay!        ",
+    "   Y ustedes no estan a este nivel.             ",
 };
 static s8* msgWinPL03_21P[2] = {
-    "   My style may change, but the outcome         ",
-    "   is always the same. I win. You lose!         ",
+    "   Young Hou, Santiago, Concepcion.             ",
+    "   No tienen cocos pa' venir a pelear.          ",
 };
 static s8* msgWinPL03_22P[2] = {
-    "   Now you're always afraid of things           ",
-    "   falling on you from above? Sorry!            ",
+    "   Lad que? Lad callampa, Lad pico,             ",
+    "   Lad coco... conchetumare!                    ",
 };
 static s8* msgWinPL03_23P[2] = {
-    "   I'd rather rave than                         ",
-    "   misbehave! Later!                            ",
+    "   Thiago Silva los va a recibir                ",
+    "   con una escopeta mas grande!                 ",
 };
 static s8* msgWinPL03_24P[2] = {
-    "   Perhaps you'd prefer to challenge            ",
-    "   me at a skateboarding game?                  ",
+    "   CHUUUPAME EL PIIIIIICO! JA!                  ",
+    "   Anda a cortarte el pelo, conchetumare!       ",
 };
-static s8* msgWinPL03_25P[1] = { "   Cheap? I paid a lot for this hat!            " };
+static s8* msgWinPL03_25P[1] = { "   Estoy enamorado.                             " };
 static s8* msgWinPL03_26P[2] = {
-    "   My skateboard isn't a stretcher,             ",
-    "   but it'll get you to the hospital!           ",
+    "   Te voy a sacar los ojos,                     ",
+    "   conchetumare. Te voy a sacar los ojos!       ",
 };
 static s8* msgWinPL03_27P[2] = {
-    "   Don't you know it's rude to ask your         ",
-    "   opponent to let you win a round?!            ",
+    "   SAQUEN los pasajes de vuelta                 ",
+    "   en estos momentos, conchetumare!             ",
 };
 
 static s8** msgWinAdrPL03[28] = {
